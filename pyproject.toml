@@ -1,0 +1,19 @@
+[project]
+name = "repo-intel-agent"
+version = "1.0.0"
+description = "RepoIntelAgent - GitHub Repository Auditor & Tech Due-Diligence Agentic AI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.35.0",
+    "google-genai>=1.0.0",
+    "pydantic>=2.7.0",
+    "plotly>=5.22.0",
+    "pandas>=2.2.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

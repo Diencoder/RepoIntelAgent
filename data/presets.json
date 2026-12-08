@@ -1,0 +1,134 @@
+{
+  "presets": [
+    {
+      "full_name": "streamlit/streamlit",
+      "name": "streamlit",
+      "owner": "streamlit",
+      "html_url": "https://github.com/streamlit/streamlit",
+      "description": "Streamlit — A faster way to build and share data apps.",
+      "homepage": "https://streamlit.io",
+      "primary_language": "Python",
+      "languages": {"Python": 8200000, "TypeScript": 6400000, "SCSS": 320000},
+      "stars": 46600,
+      "forks": 4300,
+      "watchers": 46600,
+      "open_issues": 1450,
+      "license_name": "Apache-2.0",
+      "default_branch": "develop",
+      "topics": ["python", "data-science", "machine-learning", "streamlit", "dashboard"],
+      "created_at": "2019-08-24T17:19:00Z",
+      "updated_at": "2026-12-08T08:00:00Z",
+      "pushed_at": "2026-12-08T07:45:00Z",
+      "size_kb": 185000,
+      "is_archived": false,
+      "root_files": [".github", "lib", "frontend", "e2e_playwright", "README.md", "LICENSE", "pyproject.toml", "Makefile"],
+      "readme_excerpt": "# Streamlit\nA faster way to build and share data apps.\n\n## Installation\n```bash\npip install streamlit\nstreamlit hello\n```",
+      "recent_commits": [
+        {"sha": "a1b2c3d", "author": "streamlit-dev", "date": "2026-12-08T07:45:00Z", "message": "fix: improve dataframe column configuration stability"},
+        {"sha": "e4f5g6h", "author": "core-maintainer", "date": "2026-12-07T18:20:00Z", "message": "feat: optimize websocket state caching"},
+        {"sha": "i7j8k9l", "author": "ci-bot", "date": "2026-12-07T12:10:00Z", "message": "chore: update playwright visual baselines"}
+      ],
+      "recent_issues": [
+        {"number": 9801, "title": "Feature request: native dark mode toggle per page", "state": "open", "comments": 12, "created_at": "2026-12-05T10:00:00Z", "labels": ["enhancement"]},
+        {"number": 9798, "title": "st.plotly_chart resize jitter in tabs", "state": "open", "comments": 4, "created_at": "2026-12-04T09:15:00Z", "labels": ["bug"]}
+      ],
+      "data_source": "Offline Preset Snapshot"
+    },
+    {
+      "full_name": "tiangolo/fastapi",
+      "name": "fastapi",
+      "owner": "tiangolo",
+      "html_url": "https://github.com/tiangolo/fastapi",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "homepage": "https://fastapi.tiangolo.com/",
+      "primary_language": "Python",
+      "languages": {"Python": 5900000, "Shell": 45000},
+      "stars": 81500,
+      "forks": 6900,
+      "watchers": 81500,
+      "open_issues": 320,
+      "license_name": "MIT",
+      "default_branch": "master",
+      "topics": ["python", "api", "fastapi", "openapi", "pydantic", "asyncio"],
+      "created_at": "2018-12-08T08:21:47Z",
+      "updated_at": "2026-12-08T06:00:00Z",
+      "pushed_at": "2026-12-08T05:30:00Z",
+      "size_kb": 92000,
+      "is_archived": false,
+      "root_files": [".github", "fastapi", "tests", "docs", "README.md", "LICENSE", "pyproject.toml"],
+      "readme_excerpt": "# FastAPI\nFastAPI framework, high performance, easy to learn, fast to code, ready for production.\n\n## Installation\n```bash\npip install \"fastapi[standard]\"\n```",
+      "recent_commits": [
+        {"sha": "f1a2b3c", "author": "tiangolo", "date": "2026-12-08T05:30:00Z", "message": "docs: update Pydantic v2 migration notes"},
+        {"sha": "d4e5f6a", "author": "maintainer-2", "date": "2026-12-06T16:12:00Z", "message": "test: add coverage for lifespan dependencies"}
+      ],
+      "recent_issues": [
+        {"number": 12450, "title": "Support custom OpenAPI webhook schemas", "state": "open", "comments": 7, "created_at": "2026-12-02T11:30:00Z", "labels": ["feature"]}
+      ],
+      "data_source": "Offline Preset Snapshot"
+    },
+    {
+      "full_name": "pallets/flask",
+      "name": "flask",
+      "owner": "pallets",
+      "html_url": "https://github.com/pallets/flask",
+      "description": "The Python micro framework for building web applications.",
+      "homepage": "https://flask.palletsprojects.com",
+      "primary_language": "Python",
+      "languages": {"Python": 980000, "HTML": 12000},
+      "stars": 68900,
+      "forks": 16200,
+      "watchers": 68900,
+      "open_issues": 18,
+      "license_name": "BSD-3-Clause",
+      "default_branch": "main",
+      "topics": ["python", "flask", "web", "wsgi", "jinja"],
+      "created_at": "2010-04-06T11:11:59Z",
+      "updated_at": "2026-12-06T12:00:00Z",
+      "pushed_at": "2026-12-05T19:00:00Z",
+      "size_kb": 14500,
+      "is_archived": false,
+      "root_files": [".github", "src", "tests", "docs", "examples", "README.md", "LICENSE.txt", "pyproject.toml"],
+      "readme_excerpt": "# Flask\nFlask is a lightweight WSGI web application framework.\n\n## Installing\n```bash\npip install Flask\n```",
+      "recent_commits": [
+        {"sha": "9b8c7d6", "author": "davidism", "date": "2026-12-05T19:00:00Z", "message": "release: prepare patch release notes"},
+        {"sha": "5a4b3c2", "author": "pallets-bot", "date": "2026-12-04T09:00:00Z", "message": "ci: bump actions/checkout"}
+      ],
+      "recent_issues": [
+        {"number": 5610, "title": "Clarify async route teardown behavior in docs", "state": "open", "comments": 3, "created_at": "2026-12-01T14:20:00Z", "labels": ["docs"]}
+      ],
+      "data_source": "Offline Preset Snapshot"
+    },
+    {
+      "full_name": "langchain-ai/langchain",
+      "name": "langchain",
+      "owner": "langchain-ai",
+      "html_url": "https://github.com/langchain-ai/langchain",
+      "description": "Build context-aware reasoning applications",
+      "homepage": "https://python.langchain.com",
+      "primary_language": "Python",
+      "languages": {"Python": 14200000, "Jupyter Notebook": 450000},
+      "stars": 103000,
+      "forks": 16800,
+      "watchers": 103000,
+      "open_issues": 1950,
+      "license_name": "MIT",
+      "default_branch": "master",
+      "topics": ["llm", "agents", "rag", "langchain", "python"],
+      "created_at": "2022-10-17T02:58:36Z",
+      "updated_at": "2026-12-08T09:00:00Z",
+      "pushed_at": "2026-12-08T08:45:00Z",
+      "size_kb": 240000,
+      "is_archived": false,
+      "root_files": [".github", "libs", "docs", "cookbook", "README.md", "LICENSE", "pyproject.toml"],
+      "readme_excerpt": "# LangChain\nBuild context-aware, reasoning applications with LLMs.\n\n## Quick Install\n```bash\npip install langchain\n```",
+      "recent_commits": [
+        {"sha": "112233a", "author": "langchain-core", "date": "2026-12-08T08:45:00Z", "message": "feat(core): improve tool schema serialization"},
+        {"sha": "445566b", "author": "contributor-x", "date": "2026-12-08T04:15:00Z", "message": "fix: handle retry timeout in runnable batch"}
+      ],
+      "recent_issues": [
+        {"number": 29110, "title": "Async tool calling stream chunk merging", "state": "open", "comments": 9, "created_at": "2026-12-07T16:40:00Z", "labels": ["bug"]}
+      ],
+      "data_source": "Offline Preset Snapshot"
+    }
+  ]
+}
